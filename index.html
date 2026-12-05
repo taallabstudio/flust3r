@@ -262,6 +262,28 @@ footer{
         border-right: none;
     }
 }
+
+/* DESKTOP LAYOUT */
+@media (min-width: 768px) {
+    body { padding: 48px 24px; align-items: flex-start; background: radial-gradient(ellipse at 50% 0%, #25212f 0%, #111 62%); }
+    .app { width: min(1180px, 100%); max-width: 1180px; padding: 38px 48px; border-width: 2px; border-radius: 14px; box-shadow: 0 24px 80px rgba(0,0,0,.42); }
+    nav { margin-bottom: 42px; font-size: 16px; }
+    .profile { padding: 8px 0 34px; }
+    .avatar-frame { width: 148px; height: 148px; }
+    .user-info { font-size: 12px; margin-bottom: 12px; }
+    .content-grid { display: grid; grid-template-columns: minmax(0,1.15fr) minmax(300px,.85fr); gap: 36px; align-items: start; }
+    .section-title { font-size: 12px; margin-bottom: 18px; }
+    .links { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 12px; margin-bottom: 0; }
+    .card { min-height: 64px; padding: 18px; font-size: 13px; transition: transform .2s ease, background .2s ease, opacity .2s ease; }
+    .card:hover { transform: translateY(-3px); background: linear-gradient(90deg,#30303b,#1b1b24); opacity: 1; }
+    .track-embed { margin-bottom: 18px; }
+    .join-btn { margin-top: 34px; padding: 18px; font-size: 13px; letter-spacing: 1px; }
+    footer { font-size: 11px; padding-top: 8px; }
+}
+@media (min-width: 1200px) {
+    .app { padding: 44px 56px; }
+    .content-grid { gap: 52px; }
+}
 </style>
 
 </head>
@@ -297,87 +319,23 @@ footer{
 
     </section>
 
-    <div class="section-title">
-        NETWORK_NODES
-    </div>
-
-    <div class="links">
-
-        <a href="https://instagram.com/flust3r_slf" class="card" >
-                <div>
-                    <i class="bi bi-instagram"></i>
-                    INSTAGRAM
-                </div>
-
-            </a>
-
-        <a href="https://open.spotify.com/artist/0SynMnLM4HtCd6qt7SVLPI?si=Z6BJerZ1SuOAhJHiHnTsJA" class="card">
-            <div>
-                <i class="bi bi-spotify"></i>
-                SPOTIFY
-            </div>
-
-        </a>
-
-        <a href="https://soundcloud.com/so-low-freaks" class="card">
-            <div>
-                <i class="bi bi-discord"></i>
-                SOUNDCLOUD
-            </div>
-
-        </a>
-
-        <a href="https://www.youtube.com/channel/UCWcgDLHy4jRfh-3a-7X0E3A" class="card">
-            <div>
-                <i class="bi bi-youtube"></i>
-                YOUTUBE
-            </div>
-
-        </a>
-
-    </div>
-
-    <div class="section-title">
-        LATEST_TRANSMISSIONS
-    </div>
-
-    <div class="track-embed">
-        <iframe
-            src="https://open.spotify.com/embed/track/504HWUHfUxsPsxLvMtcRQ0?utm_source=generator&theme=0"
-            width="100%"
-            height="152"
-            frameborder="0"
-            allowfullscreen
-            allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
-            loading="lazy">
-        </iframe>
+    <div class="content-grid">
+    <section class="transmission-panel">
+        <div class="section-title">LATEST_TRANSMISSIONS</div>
+        <div class="track-embed"><iframe src="https://open.spotify.com/embed/track/504HWUHfUxsPsxLvMtcRQ0?utm_source=generator&theme=0" width="100%" height="152" frameborder="0" allowfullscreen allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe></div>
+        <div class="track-embed"><iframe src="https://open.spotify.com/embed/track/4gYS0Z9IPRleVv0WCLROTw?utm_source=generator&theme=0" width="100%" height="152" frameborder="0" allowfullscreen allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe></div>
+        <div class="track-embed"><iframe src="https://open.spotify.com/embed/track/0lo0DlvwZM6CZi3Iwoy9d4?utm_source=generator&theme=0" width="100%" height="152" frameborder="0" allowfullscreen allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe></div>
+    </section>
+    <section class="network-panel">
+        <div class="section-title">NETWORK_NODES</div>
+        <div class="links">
+            <a href="https://instagram.com/flust3r_slf" class="card"><div><i class="bi bi-instagram"></i> INSTAGRAM</div></a>
+            <a href="https://open.spotify.com/artist/0SynMnLM4HtCd6qt7SVLPI?si=Z6BJerZ1SuOAhJHiHnTsJA" class="card"><div><i class="bi bi-spotify"></i> SPOTIFY</div></a>
+            <a href="https://soundcloud.com/so-low-freaks" class="card"><div><i class="bi bi-discord"></i> SOUNDCLOUD</div></a>
+            <a href="https://www.youtube.com/channel/UCWcgDLHy4jRfh-3a-7X0E3A" class="card"><div><i class="bi bi-youtube"></i> YOUTUBE</div></a>
+        </div>
+    </section>
 </div>
-
-    <div class="track-embed">
-        <iframe
-            src="https://open.spotify.com/embed/track/4gYS0Z9IPRleVv0WCLROTw?utm_source=generator&theme=0"
-            width="100%"
-            height="152"
-            frameborder="0"
-            allowfullscreen
-            allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
-            loading="lazy">
-        </iframe>
-</div>
-
-    <div class="track-embed">
-
-        <iframe
-            src="https://open.spotify.com/embed/track/0lo0DlvwZM6CZi3Iwoy9d4?utm_source=generator&theme=0"
-            width="100%"
-            height="152"
-            frameborder="0"
-            allowfullscreen
-            allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
-            loading="lazy">
-        </iframe>
-
-    </div>
 
     <button class="join-btn" onclick="window.open('https://flust3rmusic.dpdns.org', '_blank');">
        
