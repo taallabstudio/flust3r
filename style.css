@@ -19,7 +19,7 @@ a{color:inherit;text-decoration:none}
 .hero-wordmark{position:absolute;z-index:0;top:43%;left:0;width:100%;transform:translateY(-50%);display:flex;justify-content:space-around;align-items:center;padding:0 2.5%;font:700 clamp(56px,8.3vw,112px)/1 var(--display);letter-spacing:.08em;color:#f6f5f1;pointer-events:none;white-space:nowrap}
 .portrait-wrap{position:absolute;z-index:1;inset:8px 19% 62px;display:flex;justify-content:center;align-items:center;pointer-events:none}
 .portrait-glow{position:absolute;width:68%;height:78%;background:radial-gradient(ellipse,rgba(25,206,218,.22),rgba(255,44,153,.18) 48%,transparent 73%);filter:blur(30px)}
-.hero-portrait{position:relative;height:112%;width:auto;max-width:none;object-fit:contain;image-rendering:auto;object-position:center bottom;filter:drop-shadow(-15px 0 28px rgba(0,205,255,.17)) drop-shadow(15px 0 28px rgba(255,0,132,.17))}
+.hero-portrait{position:relative;height:100%;width:auto;max-width:100%;object-fit:contain;image-rendering:auto;object-position:center bottom;filter:none}
 .hero-bottom{position:relative;z-index:2;display:flex;align-items:flex-end;justify-content:space-between;gap:30px}
 .hero-copy{max-width:480px;color:#b4bcb2;font-size:13px;line-height:1.75}
 .hero-actions{display:flex;gap:14px;flex:0 0 auto}
